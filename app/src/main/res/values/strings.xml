@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Expense Tracker</string>
+    <string name="month_total">This month\'s total</string>
+    <string name="by_category">Spending by category</string>
+    <string name="by_category_note">Shown in USD (KHR converted)</string>
+    <string name="recent_expenses">Recent expenses</string>
+    <string name="add_expense">Add expense</string>
+    <string name="delete">Delete</string>
+    <string name="undo">Undo</string>
+    <string name="expense_deleted">Expense deleted</string>
+    <string name="no_expenses">No expenses yet</string>
+    <string name="amount_usd">$%1$s</string>
+    <string name="amount_khr">%1$s ៛</string>
+    <string name="cat_food">Food</string>
+    <string name="cat_transport">Transport</string>
+    <string name="cat_bills">Bills</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="cat_health">Health</string>
+    <string name="cat_other">Other</string>
+</resources>
